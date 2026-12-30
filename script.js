@@ -1,6 +1,6 @@
 const languages = {
     en: {
-        nav: ["Home", "Anatomy", "How It Works", "Repair", "Reuse", "Recycle", "Fun Facts"],
+        nav: ["Home", "Anatomy", "How It Works", "Repair", "Reuse", "Recycle", "Fun Facts","QR Library"],
         tagline: "Learn • Repair • Reuse • Recycle",
         homeTitle: "Give Old Electronics a New Purpose",
         homeText: "Explore computer parts, understand how technology works, learn safe repair checks and discover responsible ways to reuse and recycle electronic waste.",
@@ -47,7 +47,7 @@ const languages = {
     },
 
     hi: {
-        nav: ["होम", "कंप्यूटर के भाग", "कंप्यूटर कैसे काम करता है", "मरम्मत", "दोबारा उपयोग", "रीसाइक्लिंग", "रोचक तथ्य"],
+        nav: ["होम", "कंप्यूटर के भाग", "कंप्यूटर कैसे काम करता है", "मरम्मत", "दोबारा उपयोग", "रीसाइक्लिंग", "रोचक तथ्य", "QR लाइब्रेरी"],
         tagline: "सीखें • मरम्मत करें • दोबारा उपयोग करें • रीसायकल करें",
         homeTitle: "पुराने इलेक्ट्रॉनिक्स को दें एक नया उद्देश्य",
         homeText: "कंप्यूटर के भागों को जानें, तकनीक कैसे काम करती है समझें, सुरक्षित मरम्मत की शुरुआती जाँच सीखें और ई-वेस्ट को दोबारा उपयोग तथा रीसायकल करने के तरीके जानें।",
@@ -94,7 +94,7 @@ const languages = {
     },
 
     mr: {
-        nav: ["मुख्यपृष्ठ", "संगणकाचे भाग", "संगणक कसा काम करतो", "दुरुस्ती", "पुनर्वापर", "पुनर्चक्रण", "रोचक माहिती"],
+        nav: ["मुख्यपृष्ठ", "संगणकाचे भाग", "संगणक कसा काम करतो", "दुरुस्ती", "पुनर्वापर", "पुनर्चक्रण", "रोचक माहिती", "QR लायब्ररी"],
         tagline: "शिका • दुरुस्त करा • पुनर्वापर करा • पुनर्चक्रण करा",
         homeTitle: "जुन्या इलेक्ट्रॉनिक्सला द्या एक नवीन उद्देश",
         homeText: "संगणकाचे भाग जाणून घ्या, तंत्रज्ञान कसे काम करते ते समजून घ्या, सुरक्षित दुरुस्तीच्या प्राथमिक तपासण्या शिका आणि ई-कचऱ्याचा पुनर्वापर व पुनर्चक्रण कसे करावे ते जाणून घ्या.",
@@ -148,7 +148,8 @@ const pages = [
     "repair.html",
     "reuse.html",
     "recycle.html",
-    "funfacts.html"
+    "funfacts.html",
+	"qr-library.html"
 ];
 
 const pageFiles = [
@@ -158,7 +159,8 @@ const pageFiles = [
     "repair.html",
     "reuse.html",
     "recycle.html",
-    "funfacts.html"
+    "funfacts.html",
+	"qr-library.html"
 ];
 
 const pageKeys = [
@@ -168,7 +170,8 @@ const pageKeys = [
     "repair",
     "reuse",
     "recycle",
-    "funfacts"
+    "funfacts",
+	"qr-library"
 ];
 
 const images = {

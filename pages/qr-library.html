@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Computer Learning | QR Library</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7f2;
+    color: #263c35;
+}
+
+/* HEADER */
+
+header {
+    background: #dce9df;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #315b49;
+}
+
+header a {
+    text-decoration: none;
+    color: #315b49;
+    font-weight: 600;
+}
+
+/* HERO SECTION */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 45px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e1eee4;
+    color: #47765e;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: #294b3d;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #697b71;
+    max-width: 620px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* QR SECTION */
+
+.section {
+    padding: 20px 8% 75px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 26px;
+    color: #315b49;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #849187;
+    font-size: 14px;
+}
+
+/* GRID */
+
+.qr-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.qr-card {
+    background: #ffffff;
+    border: 1px solid #e4ebe4;
+    border-radius: 18px;
+    padding: 22px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(43, 75, 57, 0.05);
+}
+
+.qr-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(43, 75, 57, 0.12);
+}
+
+.number {
+    display: inline-block;
+    background: #e5efe7;
+    color: #47765e;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 14px;
+}
+
+.qr-card h3 {
+    color: #315b49;
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.qr-card p {
+    color: #849187;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    margin-bottom: 15px;
+}
+
+.qr-image {
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    padding: 10px;
+    background: #ffffff;
+    border: 1px solid #edf0eb;
+    border-radius: 12px;
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.scan-text {
+    color: #64836e;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    background: #dce9df;
+    text-align: center;
+    padding: 25px 15px;
+    color: #557365;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .qr-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 580px) {
+    .qr-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    header {
+        padding: 18px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <div class="logo">E-Waste to EduTech</div>
+    <a href="../index.html">← Back to Home</a>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <span class="tag">EXPLORE • SCAN • LEARN</span>
+
+    <h1>Computer Learning QR Library</h1>
+
+    <p>
+        Discover computer technology through interactive QR codes.
+        Scan, explore and learn about computer components,
+        hardware, software and e-waste awareness.
+    </p>
+
+</section>
+
+<!-- QR COLLECTION -->
+
+<section class="section">
+
+    <div class="section-heading">
+        <h2>Explore Learning Topics</h2>
+        <p>Choose a topic and scan its QR code to explore more.</p>
+    </div>
+
+    <div class="qr-grid">
+
+        <!-- 01 -->
+        <div class="qr-card">
+            <span class="number">01</span>
+            <h3>Storage and Memory Devices</h3>
+            <p>Learn about different storage and memory devices.</p>
+            <img class="qr-image" src="../images/storage-memory-qr.png" alt="Storage and Memory QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 02 -->
+        <div class="qr-card">
+            <span class="number">02</span>
+            <h3>Input and Output Devices</h3>
+            <p>Explore devices used to enter and receive information.</p>
+            <img class="qr-image" src="../images/input-output-qr.png" alt="Input and Output QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 03 -->
+        <div class="qr-card">
+            <span class="number">03</span>
+            <h3>Basic Computer Parts</h3>
+            <p>Understand the basic parts of a computer system.</p>
+            <img class="qr-image" src="../images/computer-parts-qr.png" alt="Computer Parts QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 04 -->
+        <div class="qr-card">
+            <span class="number">04</span>
+            <h3>Internal Hardware Components</h3>
+            <p>Discover the important components inside a computer.</p>
+            <img class="qr-image" src="../images/internal-hardware-qr.png" alt="Internal Hardware QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 05 -->
+        <div class="qr-card">
+            <span class="number">05</span>
+            <h3>CPU and Its Functions</h3>
+            <p>Learn how the CPU processes instructions and data.</p>
+            <img class="qr-image" src="../images/cpu-qr.png" alt="CPU QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 06 -->
+        <div class="qr-card">
+            <span class="number">06</span>
+            <h3>RAM vs ROM</h3>
+            <p>Understand the difference between RAM and ROM.</p>
+            <img class="qr-image" src="../images/ram-rom-qr.png" alt="RAM and ROM QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 07 -->
+        <div class="qr-card">
+            <span class="number">07</span>
+            <h3>Motherboard</h3>
+            <p>Explore the main circuit board of a computer.</p>
+            <img class="qr-image" src="../images/motherboard-qr.png" alt="Motherboard QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 08 -->
+        <div class="qr-card">
+            <span class="number">08</span>
+            <h3>Types of Computers</h3>
+            <p>Discover different types and uses of computers.</p>
+            <img class="qr-image" src="../images/computer-types-qr.png" alt="Computer Types QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 09 -->
+        <div class="qr-card">
+            <span class="number">09</span>
+            <h3>Operating System</h3>
+            <p>Learn how an operating system manages a computer.</p>
+            <img class="qr-image" src="../images/operating-system-qr.png" alt="Operating System QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 10 -->
+        <div class="qr-card">
+            <span class="number">10</span>
+            <h3>Computer Networking</h3>
+            <p>Understand how computers connect and communicate.</p>
+            <img class="qr-image" src="../images/networking-qr.png" alt="Networking QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 11 -->
+        <div class="qr-card">
+            <span class="number">11</span>
+            <h3>What is E-Waste?</h3>
+            <p>Learn about electronic waste and its impact.</p>
+            <img class="qr-image" src="../images/e-waste-qr.png" alt="E-Waste QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+        <!-- 12 -->
+        <div class="qr-card">
+            <span class="number">12</span>
+            <h3>3R - Reduce, Reuse, Recycle</h3>
+            <p>Discover responsible ways to manage electronic waste.</p>
+            <img class="qr-image" src="../images/recycle-3r-qr.png" alt="3R QR Code">
+            <div class="scan-text">SCAN TO LEARN</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>Learning Today, Building a Greener Tomorrow 🌱</p>
+    <p>© 2026 E-Waste to EduTech | Computer Learning Library</p>
+</footer>
+
+</body>
+</html>
